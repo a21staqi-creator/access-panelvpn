@@ -1,0 +1,1194 @@
+{
+  "users": [
+    {
+      "id": "usr-1",
+      "username": "ali_gamer_pro",
+      "uuid": "7f4c9a12-4b88-4e21-9b10-12a34b56c789",
+      "emailNote": "پکیج گیمینگ دبی و ترکیه",
+      "status": "active",
+      "preset": "gaming",
+      "cores": [
+        "wireguard",
+        "hysteria2",
+        "xray"
+      ],
+      "nodeIds": [
+        "node-ae-dxb",
+        "node-tr-ist"
+      ],
+      "usedTrafficGb": 34.6,
+      "dataLimitGb": 100,
+      "trafficResetStrategy": "month",
+      "expireAt": "2026-12-31T19:14:00.613Z",
+      "onHold": false,
+      "onHoldDays": 30,
+      "maxDevices": 2,
+      "onlineDevices": 1,
+      "subToken": "acc_ali_9x2kL",
+      "resellerId": "res-1",
+      "createdAt": "2026-12-01T19:14:00.613Z"
+    },
+    {
+      "id": "usr-2",
+      "username": "sara_insta_vip",
+      "uuid": "3e8a1b55-9c12-4a40-8d33-98f76e54d321",
+      "emailNote": "اینستاگرام و یوتیوب بدون قطعی",
+      "status": "active",
+      "preset": "instagram",
+      "cores": [
+        "xray",
+        "singbox",
+        "hysteria2"
+      ],
+      "nodeIds": [
+        "node-de-fra",
+        "node-nl-ams"
+      ],
+      "usedTrafficGb": 68.2,
+      "dataLimitGb": 150,
+      "trafficResetStrategy": "month",
+      "expireAt": "2026-12-25T19:14:00.613Z",
+      "onHold": false,
+      "onHoldDays": 30,
+      "maxDevices": 3,
+      "onlineDevices": 2,
+      "subToken": "acc_sara_4mP8q",
+      "resellerId": "res-1",
+      "createdAt": "2026-11-25T19:14:00.613Z"
+    },
+    {
+      "id": "usr-3",
+      "username": "reza_trade_ai",
+      "uuid": "9b2d4e66-1a23-4f89-bc01-45d67e89a012",
+      "emailNote": "آی‌پی ثابت بایننس و ChatGPT",
+      "status": "active",
+      "preset": "ai_trade",
+      "cores": [
+        "xray",
+        "openvpn"
+      ],
+      "nodeIds": [
+        "node-us-ny",
+        "node-de-fra"
+      ],
+      "usedTrafficGb": 12.4,
+      "dataLimitGb": 80,
+      "trafficResetStrategy": "no_reset",
+      "expireAt": "2027-01-21T19:14:00.613Z",
+      "onHold": false,
+      "onHoldDays": 60,
+      "maxDevices": 2,
+      "onlineDevices": 1,
+      "subToken": "acc_reza_7tN1v",
+      "resellerId": "res-2",
+      "createdAt": "2026-11-22T19:14:00.613Z"
+    },
+    {
+      "id": "usr-4",
+      "username": "mahsa_4k_stream",
+      "uuid": "1c5f8a22-6d77-4b33-9e44-78a90b12c345",
+      "emailNote": "یوتیوب 4K و نتفلیکس",
+      "status": "limited",
+      "preset": "youtube",
+      "cores": [
+        "singbox",
+        "tuic"
+      ],
+      "nodeIds": [
+        "node-nl-ams"
+      ],
+      "usedTrafficGb": 200,
+      "dataLimitGb": 200,
+      "trafficResetStrategy": "month",
+      "expireAt": "2026-12-16T19:14:00.613Z",
+      "onHold": false,
+      "onHoldDays": 30,
+      "maxDevices": 4,
+      "onlineDevices": 0,
+      "subToken": "acc_mahsa_2wR5y",
+      "resellerId": "res-1",
+      "createdAt": "2026-11-16T19:14:00.613Z"
+    },
+    {
+      "id": "usr-5",
+      "username": "kian_onhold_90d",
+      "uuid": "6d0e3f44-2b55-4c99-8a77-11b22c33d445",
+      "emailNote": "تحویل نماینده - شروع با اولین اتصال",
+      "status": "on_hold",
+      "preset": "anti_censor",
+      "cores": [
+        "xray",
+        "amneziawg",
+        "hysteria2"
+      ],
+      "nodeIds": [
+        "node-fi-hel",
+        "node-de-fra"
+      ],
+      "usedTrafficGb": 0,
+      "dataLimitGb": 0,
+      "trafficResetStrategy": "no_reset",
+      "expireAt": "2027-03-07T19:14:00.613Z",
+      "onHold": true,
+      "onHoldDays": 90,
+      "maxDevices": 3,
+      "onlineDevices": 0,
+      "subToken": "acc_kian_5zX9b",
+      "resellerId": "res-2",
+      "createdAt": "2026-12-06T19:14:00.613Z"
+    },
+    {
+      "id": "usr-6",
+      "username": "nima_expired_test",
+      "uuid": "5a1b2c33-8e99-4d11-a222-33c44d55e667",
+      "emailNote": "اکانت تست یک‌ماهه",
+      "status": "expired",
+      "preset": "download",
+      "cores": [
+        "wireguard",
+        "shadowsocks"
+      ],
+      "nodeIds": [
+        "node-de-fra"
+      ],
+      "usedTrafficGb": 41.2,
+      "dataLimitGb": 100,
+      "trafficResetStrategy": "no_reset",
+      "expireAt": "2026-12-05T19:14:00.613Z",
+      "onHold": false,
+      "onHoldDays": 30,
+      "maxDevices": 2,
+      "onlineDevices": 0,
+      "subToken": "acc_nima_8cV3n",
+      "resellerId": "res-1",
+      "createdAt": "2026-11-05T19:14:00.613Z"
+    }
+  ],
+  "inbounds": [
+    {
+      "id": "inb-vless-reality",
+      "tag": "VLESS_TCP_REALITY",
+      "coreId": "xray",
+      "protocol": "vless",
+      "listen": "0.0.0.0",
+      "port": 443,
+      "transport": "tcp",
+      "security": "reality",
+      "sni": "www.samsung.com",
+      "enabled": true,
+      "hosts": [
+        {
+          "id": "hst-1",
+          "remark": "🇩🇪 {USERNAME} · Reality Direct",
+          "address": "de-fra.access-limoo.net",
+          "port": 443,
+          "sni": "www.samsung.com",
+          "hostHeader": "",
+          "path": "",
+          "security": "inbound_default",
+          "alpn": "h2,http/1.1",
+          "fingerprint": "chrome",
+          "fragment": "10-30,10-20,tlshello",
+          "enabled": true
+        },
+        {
+          "id": "hst-2",
+          "remark": "🇦🇪 {USERNAME} · Gaming Tunnel",
+          "address": "ir-tunnel.access-limoo.net",
+          "port": 443,
+          "sni": "www.speedtest.net",
+          "hostHeader": "",
+          "path": "",
+          "security": "inbound_default",
+          "alpn": "h2",
+          "fingerprint": "ios",
+          "fragment": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "inb-vless-ws",
+      "tag": "VLESS_WS_CDN",
+      "coreId": "xray",
+      "protocol": "vless",
+      "listen": "0.0.0.0",
+      "port": 8443,
+      "transport": "ws",
+      "security": "tls",
+      "sni": "cdn.access-limoo.net",
+      "enabled": true,
+      "hosts": [
+        {
+          "id": "hst-3",
+          "remark": "🇳🇱 {USERNAME} · Cloudflare Clean",
+          "address": "104.16.132.229",
+          "port": 443,
+          "sni": "cdn.access-limoo.net",
+          "hostHeader": "cdn.access-limoo.net",
+          "path": "/access-ws?ed=2048",
+          "security": "tls",
+          "alpn": "http/1.1",
+          "fingerprint": "chrome",
+          "fragment": "10-20,10-15,tlshello",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "inb-hy2",
+      "tag": "HYSTERIA2_QUIC",
+      "coreId": "hysteria2",
+      "protocol": "hysteria2",
+      "listen": "0.0.0.0",
+      "port": 443,
+      "transport": "quic",
+      "security": "tls",
+      "sni": "bing.com",
+      "enabled": true,
+      "hosts": [
+        {
+          "id": "hst-4",
+          "remark": "🇹🇷 {USERNAME} · Hysteria2 Brutal",
+          "address": "tr-ist.access-limoo.net",
+          "port": 443,
+          "sni": "bing.com",
+          "hostHeader": "",
+          "path": "",
+          "security": "tls",
+          "alpn": "h3",
+          "fingerprint": "chrome",
+          "fragment": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "inb-wg",
+      "tag": "WIREGUARD_GAMING",
+      "coreId": "wireguard",
+      "protocol": "wireguard",
+      "listen": "0.0.0.0",
+      "port": 51820,
+      "transport": "udp",
+      "security": "noise",
+      "sni": "",
+      "enabled": true,
+      "hosts": [
+        {
+          "id": "hst-5",
+          "remark": "🇦🇪 {USERNAME} · WireGuard 22ms",
+          "address": "ae-dxb.access-limoo.net",
+          "port": 51820,
+          "sni": "",
+          "hostHeader": "",
+          "path": "",
+          "security": "none",
+          "alpn": "",
+          "fingerprint": "random",
+          "fragment": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "inb-ovpn",
+      "tag": "OPENVPN_DCO_TLS",
+      "coreId": "openvpn",
+      "protocol": "openvpn",
+      "listen": "0.0.0.0",
+      "port": 1194,
+      "transport": "udp",
+      "security": "tls-crypt",
+      "sni": "",
+      "enabled": true,
+      "hosts": [
+        {
+          "id": "hst-6",
+          "remark": "🇩🇪 {USERNAME} · OpenVPN Enterprise",
+          "address": "de-fra.access-limoo.net",
+          "port": 1194,
+          "sni": "",
+          "hostHeader": "",
+          "path": "",
+          "security": "tls",
+          "alpn": "",
+          "fingerprint": "random",
+          "fragment": "",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "cores": [
+    {
+      "id": "xray",
+      "name": "Xray-core",
+      "engineLabel": "VLESS · Reality · XHTTP · Trojan",
+      "protocols": [
+        "VLESS-Vision",
+        "REALITY",
+        "XHTTP / SplitHTTP",
+        "gRPC",
+        "VMess",
+        "Trojan"
+      ],
+      "enabled": true,
+      "defaultPort": 443,
+      "transport": "tcp",
+      "security": "reality",
+      "sni": "www.samsung.com",
+      "publicKey": "wL9nK4pQ7sT2vX5zB8cD1fG3hJ6mN0pR4tW7yZ9aC2E=",
+      "privateKey": "pQ7sT2vX5zB8cD1fG3hJ6mN0pR4tW7yZ9aC2EwL9nK4=",
+      "shortId": "8a4f2c91e0b3",
+      "fingerprint": "chrome",
+      "fragmentEnabled": true,
+      "fragmentLength": "10-30",
+      "fragmentInterval": "10-20",
+      "muxEnabled": false,
+      "upMbps": 1000,
+      "downMbps": 1000,
+      "activeConnections": 1482,
+      "description": "هسته قدرتمند Xray با پشتیبانی از Reality و Fragment برای عبور از فیلترینگ شدید با کمترین مصرف باتری."
+    },
+    {
+      "id": "singbox",
+      "name": "Sing-box",
+      "engineLabel": "Universal Core · Rule-Sets · FakeIP",
+      "protocols": [
+        "VLESS",
+        "Hysteria2",
+        "TUIC",
+        "ShadowTLS v3",
+        "WireGuard",
+        "DNS FakeIP"
+      ],
+      "enabled": true,
+      "defaultPort": 8443,
+      "transport": "ws",
+      "security": "tls",
+      "sni": "cdn.cloudflare.net",
+      "fingerprint": "ios",
+      "fragmentEnabled": true,
+      "fragmentLength": "20-50",
+      "fragmentInterval": "5-15",
+      "muxEnabled": true,
+      "upMbps": 1000,
+      "downMbps": 1000,
+      "activeConnections": 940,
+      "description": "هسته مدرن و فوق‌سریع همه‌کاره با روتینگ هوشمند اپ‌ها (اینستاگرام، یوتیوب، گیم) و FakeIP."
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "engineLabel": "Kernel L3 VPN · Ultra-Low Latency",
+      "protocols": [
+        "WireGuard UDP",
+        "IPv4/IPv6 Dual-Stack"
+      ],
+      "enabled": true,
+      "defaultPort": 51820,
+      "transport": "udp",
+      "security": "noise",
+      "sni": "",
+      "publicKey": "K7xR9mN2qT5vW8yB1cE4gH6jL9nP2rS5uX8zA0bD3F0=",
+      "privateKey": "mN2qT5vW8yB1cE4gH6jL9nP2rS5uX8zA0bD3F0K7xR9=",
+      "fingerprint": "random",
+      "fragmentEnabled": false,
+      "fragmentLength": "",
+      "fragmentInterval": "",
+      "muxEnabled": false,
+      "upMbps": 2000,
+      "downMbps": 2000,
+      "activeConnections": 615,
+      "description": "سریع‌ترین هسته کرنل لینوکس دنیا؛ ایده‌آل برای گیمینگ پینگ پایین، دانلود حجیم و روترهای خانگی."
+    },
+    {
+      "id": "amneziawg",
+      "name": "AmneziaWG",
+      "engineLabel": "Obfuscated WireGuard · Anti-DPI",
+      "protocols": [
+        "AWG Junk-Packet",
+        "Random Header Magic"
+      ],
+      "enabled": true,
+      "defaultPort": 51821,
+      "transport": "udp-obfs",
+      "security": "noise",
+      "sni": "",
+      "publicKey": "A9mZ2nX4cV6bN8mQ1wE3rT5yU7iO9pL2kJ4hG6fD8S0=",
+      "privateKey": "cV6bN8mQ1wE3rT5yU7iO9pL2kJ4hG6fD8S0A9mZ2nX4=",
+      "fingerprint": "random",
+      "fragmentEnabled": false,
+      "fragmentLength": "",
+      "fragmentInterval": "",
+      "muxEnabled": false,
+      "upMbps": 1500,
+      "downMbps": 1500,
+      "awgParams": {
+        "jc": 6,
+        "jmin": 50,
+        "jmax": 950,
+        "s1": 38,
+        "s2": 64,
+        "h1": 184920,
+        "h2": 392014,
+        "h3": 582910,
+        "h4": 819204
+      },
+      "activeConnections": 412,
+      "description": "نسخه مبهم‌سازی‌شده WireGuard برای دور زدن مسدودسازی UDP در اپراتورهای ایران، روسیه و چین."
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN DCO",
+      "engineLabel": "Enterprise TLS-Crypt · TCP/UDP",
+      "protocols": [
+        "OpenVPN UDP+DCO",
+        "OpenVPN TCP 443",
+        "TLS-Crypt v2"
+      ],
+      "enabled": true,
+      "defaultPort": 1194,
+      "transport": "udp",
+      "security": "tls-crypt",
+      "sni": "",
+      "fingerprint": "random",
+      "fragmentEnabled": false,
+      "fragmentLength": "",
+      "fragmentInterval": "",
+      "muxEnabled": false,
+      "upMbps": 800,
+      "downMbps": 800,
+      "ovpnParams": {
+        "proto": "udp",
+        "cipher": "AES-256-GCM",
+        "dco": true,
+        "mtu": 1420
+      },
+      "activeConnections": 289,
+      "description": "پروتکل کلاسیک و سازمانی سازگار با تمام مودم‌ها، ویندوز، مک و کنسول‌ها همراه با شتاب‌دهنده DCO."
+    },
+    {
+      "id": "hysteria2",
+      "name": "Hysteria 2",
+      "engineLabel": "QUIC Brutal Congestion Control",
+      "protocols": [
+        "Hysteria2 QUIC",
+        "Salamander Obfs",
+        "Port Hopping"
+      ],
+      "enabled": true,
+      "defaultPort": 443,
+      "transport": "quic",
+      "security": "quic",
+      "sni": "bing.com",
+      "fingerprint": "chrome",
+      "fragmentEnabled": false,
+      "fragmentLength": "",
+      "fragmentInterval": "",
+      "muxEnabled": false,
+      "upMbps": 150,
+      "downMbps": 500,
+      "obfsPassword": "pasargad-salamander-key",
+      "activeConnections": 528,
+      "description": "قهرمان سرعت در اینترنت‌های ناپایدار و پر از پکت‌لاست با کنترل ازدحام Brutal و پرش پورت خودکار."
+    },
+    {
+      "id": "tuic",
+      "name": "TUIC v5",
+      "engineLabel": "0-RTT QUIC · Native UDP Relay",
+      "protocols": [
+        "TUIC v5 BBR",
+        "0-RTT Handshake"
+      ],
+      "enabled": true,
+      "defaultPort": 2083,
+      "transport": "quic",
+      "security": "tls",
+      "sni": "apple.com",
+      "fingerprint": "safari",
+      "fragmentEnabled": false,
+      "fragmentLength": "",
+      "fragmentInterval": "",
+      "muxEnabled": true,
+      "upMbps": 500,
+      "downMbps": 1000,
+      "activeConnections": 194,
+      "description": "مبتنی بر QUIC با تاخیر اتصال صفر (0-RTT)؛ عالی برای استریم 4K یوتیوب و تماس تصویری بدون قطع‌شدن."
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks 2022 / Outline",
+      "engineLabel": "AEAD-2022 · SIP002 · ssconf",
+      "protocols": [
+        "2022-blake3-aes-128-gcm",
+        "Outline Access Key"
+      ],
+      "enabled": true,
+      "defaultPort": 9443,
+      "transport": "tcp+udp",
+      "security": "none",
+      "sni": "",
+      "fingerprint": "random",
+      "fragmentEnabled": false,
+      "fragmentLength": "",
+      "fragmentInterval": "",
+      "muxEnabled": false,
+      "upMbps": 1000,
+      "downMbps": 1000,
+      "activeConnections": 310,
+      "description": "ساده، فوق‌سبک و سازگار با کلاینت Outline برای کاربران مبتدی با رمزنگاری مدرن 2022."
+    },
+    {
+      "id": "naiveproxy",
+      "name": "NaiveProxy",
+      "engineLabel": "Chromium Network Stack · HTTPS/2",
+      "protocols": [
+        "HTTP/2 Padding",
+        "QUIC Chrome Fingerprint"
+      ],
+      "enabled": false,
+      "defaultPort": 443,
+      "transport": "h2",
+      "security": "tls",
+      "sni": "cdn.pasargadx.net",
+      "fingerprint": "chrome",
+      "fragmentEnabled": false,
+      "fragmentLength": "",
+      "fragmentInterval": "",
+      "muxEnabled": false,
+      "upMbps": 600,
+      "downMbps": 600,
+      "activeConnections": 64,
+      "description": "شبیه‌سازی کامل ترافیک مرورگر کروم برای عبور از سخت‌گیرانه‌ترین فایروال‌های دولتی و سازمانی."
+    },
+    {
+      "id": "tor",
+      "name": "Tor Snowflake / Meek",
+      "engineLabel": "Emergency P2P Censorship Fallback",
+      "protocols": [
+        "WebRTC Snowflake",
+        "Obfs4 Bridge"
+      ],
+      "enabled": false,
+      "defaultPort": 7443,
+      "transport": "webrtc",
+      "security": "tls",
+      "sni": "stun.l.google.com",
+      "fingerprint": "firefox",
+      "fragmentEnabled": false,
+      "fragmentLength": "",
+      "fragmentInterval": "",
+      "muxEnabled": false,
+      "upMbps": 50,
+      "downMbps": 80,
+      "activeConnections": 18,
+      "description": "تونل اضطراری P2P برای مواقع بحران و قطعی شدید اینترنت بین‌الملل."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node-de-fra",
+      "name": "Frankfurt Ultra Edge",
+      "countryCode": "DE",
+      "countryName": "آلمان (فرانکفورت)",
+      "city": "Frankfurt",
+      "ip": "185.214.12.44",
+      "domain": "de-fra.pasargadx.net",
+      "role": "gaming_edge",
+      "status": "online",
+      "pingMs": 42,
+      "cpuUsage": 28,
+      "ramUsage": 41,
+      "bandwidthUsedTb": 14.8,
+      "bandwidthLimitTb": 40,
+      "activeUsers": 684,
+      "supportedCores": [
+        "xray",
+        "singbox",
+        "wireguard",
+        "amneziawg",
+        "hysteria2",
+        "openvpn"
+      ],
+      "warpEnabled": true,
+      "bbrEnabled": true,
+      "tunnelFrom": "IR-Tehran Relay"
+    },
+    {
+      "id": "node-nl-ams",
+      "name": "Amsterdam Media Core",
+      "countryCode": "NL",
+      "countryName": "هلند (آمستردام)",
+      "city": "Amsterdam",
+      "ip": "91.199.84.102",
+      "domain": "nl-ams.pasargadx.net",
+      "role": "streaming_edge",
+      "status": "online",
+      "pingMs": 48,
+      "cpuUsage": 34,
+      "ramUsage": 52,
+      "bandwidthUsedTb": 21.4,
+      "bandwidthLimitTb": 50,
+      "activeUsers": 812,
+      "supportedCores": [
+        "xray",
+        "singbox",
+        "hysteria2",
+        "tuic",
+        "shadowsocks"
+      ],
+      "warpEnabled": true,
+      "bbrEnabled": true,
+      "tunnelFrom": "IR-Tehran Relay"
+    },
+    {
+      "id": "node-fi-hel",
+      "name": "Helsinki Anti-DPI",
+      "countryCode": "FI",
+      "countryName": "فنلاند (هلسینکی)",
+      "city": "Helsinki",
+      "ip": "95.217.44.19",
+      "domain": "fi-hel.pasargadx.net",
+      "role": "exit",
+      "status": "online",
+      "pingMs": 56,
+      "cpuUsage": 22,
+      "ramUsage": 36,
+      "bandwidthUsedTb": 9.2,
+      "bandwidthLimitTb": 30,
+      "activeUsers": 430,
+      "supportedCores": [
+        "xray",
+        "singbox",
+        "amneziawg",
+        "wireguard",
+        "naiveproxy"
+      ],
+      "warpEnabled": false,
+      "bbrEnabled": true
+    },
+    {
+      "id": "node-tr-ist",
+      "name": "Istanbul Low-Ping Relay",
+      "countryCode": "TR",
+      "countryName": "ترکیه (استانبول)",
+      "city": "Istanbul",
+      "ip": "194.36.91.15",
+      "domain": "tr-ist.pasargadx.net",
+      "role": "gaming_edge",
+      "status": "online",
+      "pingMs": 26,
+      "cpuUsage": 45,
+      "ramUsage": 48,
+      "bandwidthUsedTb": 11.6,
+      "bandwidthLimitTb": 25,
+      "activeUsers": 519,
+      "supportedCores": [
+        "wireguard",
+        "amneziawg",
+        "hysteria2",
+        "xray",
+        "openvpn"
+      ],
+      "warpEnabled": false,
+      "bbrEnabled": true
+    },
+    {
+      "id": "node-ae-dxb",
+      "name": "Dubai Gaming & Trade",
+      "countryCode": "AE",
+      "countryName": "امارات (دبی)",
+      "city": "Dubai",
+      "ip": "152.67.180.73",
+      "domain": "ae-dxb.pasargadx.net",
+      "role": "gaming_edge",
+      "status": "online",
+      "pingMs": 22,
+      "cpuUsage": 31,
+      "ramUsage": 39,
+      "bandwidthUsedTb": 7.4,
+      "bandwidthLimitTb": 20,
+      "activeUsers": 390,
+      "supportedCores": [
+        "wireguard",
+        "hysteria2",
+        "xray",
+        "tuic"
+      ],
+      "warpEnabled": true,
+      "bbrEnabled": true
+    },
+    {
+      "id": "node-us-ny",
+      "name": "New York AI & Clean IP",
+      "countryCode": "US",
+      "countryName": "آمریکا (نیویورک)",
+      "city": "New York",
+      "ip": "104.248.55.118",
+      "domain": "us-nyc.pasargadx.net",
+      "role": "streaming_edge",
+      "status": "online",
+      "pingMs": 118,
+      "cpuUsage": 19,
+      "ramUsage": 29,
+      "bandwidthUsedTb": 6.1,
+      "bandwidthLimitTb": 25,
+      "activeUsers": 245,
+      "supportedCores": [
+        "xray",
+        "singbox",
+        "tuic",
+        "shadowsocks"
+      ],
+      "warpEnabled": false,
+      "bbrEnabled": true
+    },
+    {
+      "id": "node-jp-tok",
+      "name": "Tokyo Asia Pacific",
+      "countryCode": "JP",
+      "countryName": "ژاپن (توکیو)",
+      "city": "Tokyo",
+      "ip": "139.162.88.14",
+      "domain": "jp-tyo.pasargadx.net",
+      "role": "exit",
+      "status": "maintenance",
+      "pingMs": 138,
+      "cpuUsage": 12,
+      "ramUsage": 24,
+      "bandwidthUsedTb": 2.3,
+      "bandwidthLimitTb": 20,
+      "activeUsers": 84,
+      "supportedCores": [
+        "xray",
+        "singbox",
+        "hysteria2"
+      ],
+      "warpEnabled": true,
+      "bbrEnabled": true
+    }
+  ],
+  "profiles": [
+    {
+      "id": "gaming",
+      "titleKey": "preset_gaming_title",
+      "subtitleKey": "preset_gaming_sub",
+      "recommendedCores": [
+        "wireguard",
+        "hysteria2",
+        "amneziawg"
+      ],
+      "dnsPrimary": "1.1.1.1",
+      "dnsFallback": "8.8.8.8",
+      "mtu": 1280,
+      "routingRules": [
+        "UDP Native Relay",
+        "STUN/TURN Direct Pass",
+        "Game Ports QoS Priority",
+        "Local IPs Direct"
+      ],
+      "adBlock": false,
+      "warpExit": false,
+      "udpRelay": true,
+      "fragmentBypass": false,
+      "cleanIpOnly": true,
+      "targetApps": [
+        "Valorant",
+        "CS2",
+        "Call of Duty",
+        "PUBG Mobile",
+        "Fortnite",
+        "Dota 2"
+      ],
+      "pingTargetMs": "22-45 ms"
+    },
+    {
+      "id": "instagram",
+      "titleKey": "preset_instagram_title",
+      "subtitleKey": "preset_instagram_sub",
+      "recommendedCores": [
+        "xray",
+        "hysteria2",
+        "singbox"
+      ],
+      "dnsPrimary": "1.1.1.1",
+      "dnsFallback": "9.9.9.9",
+      "mtu": 1420,
+      "routingRules": [
+        "Meta/Instagram CDN Edge Route",
+        "TikTok ByteDance Fast Path",
+        "QUIC & HTTP/3 Enabled",
+        "Local Banking Direct"
+      ],
+      "adBlock": true,
+      "warpExit": false,
+      "udpRelay": true,
+      "fragmentBypass": true,
+      "cleanIpOnly": false,
+      "targetApps": [
+        "Instagram",
+        "TikTok",
+        "Telegram",
+        "WhatsApp",
+        "Threads"
+      ],
+      "pingTargetMs": "38-55 ms"
+    },
+    {
+      "id": "youtube",
+      "titleKey": "preset_youtube_title",
+      "subtitleKey": "preset_youtube_sub",
+      "recommendedCores": [
+        "singbox",
+        "tuic",
+        "hysteria2"
+      ],
+      "dnsPrimary": "94.140.14.14",
+      "dnsFallback": "1.1.1.1",
+      "mtu": 1460,
+      "routingRules": [
+        "YouTube 4K60 Bufferless",
+        "AdGuard DNS Ad-Strip",
+        "WARP Clean Streaming Exit",
+        "Netflix / Spotify Geo-Unlock"
+      ],
+      "adBlock": true,
+      "warpExit": true,
+      "udpRelay": true,
+      "fragmentBypass": true,
+      "cleanIpOnly": true,
+      "targetApps": [
+        "YouTube 4K",
+        "Netflix",
+        "Spotify",
+        "Twitch",
+        "Disney+"
+      ],
+      "pingTargetMs": "40-60 ms"
+    },
+    {
+      "id": "ai_trade",
+      "titleKey": "preset_ai_title",
+      "subtitleKey": "preset_ai_sub",
+      "recommendedCores": [
+        "xray",
+        "singbox",
+        "openvpn"
+      ],
+      "dnsPrimary": "8.8.8.8",
+      "dnsFallback": "1.1.1.1",
+      "mtu": 1420,
+      "routingRules": [
+        "Strict Static Residential Exit",
+        "No IP Rotation",
+        "OpenAI / Anthropic / Gemini Dedicated",
+        "Binance / Bybit Clean Subnet"
+      ],
+      "adBlock": true,
+      "warpExit": false,
+      "udpRelay": false,
+      "fragmentBypass": true,
+      "cleanIpOnly": true,
+      "targetApps": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Binance",
+        "Bybit",
+        "PayPal"
+      ],
+      "pingTargetMs": "45-90 ms"
+    },
+    {
+      "id": "anti_censor",
+      "titleKey": "preset_anticensor_title",
+      "subtitleKey": "preset_anticensor_sub",
+      "recommendedCores": [
+        "xray",
+        "amneziawg",
+        "naiveproxy"
+      ],
+      "dnsPrimary": "1.1.1.1",
+      "dnsFallback": "9.9.9.9",
+      "mtu": 1320,
+      "routingRules": [
+        "REALITY uTLS Fingerprint",
+        "TLS Hello Fragmentation",
+        "AWG Junk-Packet Padding",
+        "Fallback Port 443/2053/8443"
+      ],
+      "adBlock": true,
+      "warpExit": true,
+      "udpRelay": true,
+      "fragmentBypass": true,
+      "cleanIpOnly": false,
+      "targetApps": [
+        "All Restricted Networks",
+        "Mobile LTE/5G",
+        "Fiber DPI"
+      ],
+      "pingTargetMs": "48-75 ms"
+    },
+    {
+      "id": "download",
+      "titleKey": "preset_download_title",
+      "subtitleKey": "preset_download_sub",
+      "recommendedCores": [
+        "wireguard",
+        "hysteria2",
+        "shadowsocks"
+      ],
+      "dnsPrimary": "1.1.1.1",
+      "dnsFallback": "8.8.4.4",
+      "mtu": 1500,
+      "routingRules": [
+        "TCP BBR Congestion v3",
+        "Brutal Bandwidth Unlocked",
+        "Multi-Thread CDN Pass",
+        "Encrypted P2P Support"
+      ],
+      "adBlock": false,
+      "warpExit": false,
+      "udpRelay": true,
+      "fragmentBypass": false,
+      "cleanIpOnly": false,
+      "targetApps": [
+        "IDM",
+        "Steam",
+        "PlayStation / Xbox Updates",
+        "qBittorrent"
+      ],
+      "pingTargetMs": "40-65 ms"
+    }
+  ],
+  "subConfig": {
+    "templateName": "قالب رسمی Access VIP",
+    "brandTitle": "Access VIP Network",
+    "brandSubtitle": "اتصال پایدار، پینگ گیمینگ و بدون قطعی · ساخته شده با عشق توسط لیمو",
+    "themeStyle": "obsidian",
+    "accentColor": "#facc15",
+    "bannerImage": "/src/assets/images/sub_header_banner_1796669860139.jpg",
+    "avatarImage": "/src/assets/images/reseller_avatar_1796669858289.jpg",
+    "showBanner": true,
+    "showQrCode": true,
+    "showNodePing": true,
+    "showJalaliDate": true,
+    "showUsageBar": true,
+    "showIndividualLinks": true,
+    "showClientDownloads": true,
+    "resellerName": "نمایندگی مرکزی Access",
+    "resellerBadgeText": "نماینده رسمی تاییدشده",
+    "resellerBio": "تمامی سرورها مجهز به روتینگ هوشمند گیمینگ، اینستاگرام و یوتیوب 4K هستند. در صورت افت سرعت یا نیاز به تمدید، مستقیماً به پشتیبانی پیام دهید.",
+    "announcementText": "نود جدید دبی و فرانکفورت با هسته Hysteria2 و WireGuard گیمینگ اضافه شد. لطفاً در برنامه روی دکمه Update Subscription بزنید.",
+    "supportTelegram": "@Limoo_Support",
+    "supportWhatsapp": "+989120000000",
+    "telegramChannel": "@AccessNetwork",
+    "websiteUrl": "https://access-limoo.net",
+    "renewalNotice": "برای تمدید قبل از اتمام حجم، از ۵۰٪ تخفیف وفاداری برخوردار شوید.",
+    "tutorialSteps": [
+      "۱. برنامه مناسب گوشی یا سیستم خود را از بخش زیر دانلود و نصب کنید.",
+      "۲. روی دکمه «افزودن خودکار به برنامه» بزنید یا لینک اشتراک را کپی کنید.",
+      "۳. داخل برنامه گزینه Update Subscription را بزنید تا همه سرورها آپدیت شوند."
+    ],
+    "clientApps": [
+      {
+        "id": "v2rayng",
+        "name": "v2rayNG",
+        "platform": "Android",
+        "schemePrefix": "v2rayng://install-config?url=",
+        "downloadUrl": "https://github.com/2dust/v2rayNG/releases",
+        "enabled": true
+      },
+      {
+        "id": "hiddify",
+        "name": "Hiddify Next",
+        "platform": "Android",
+        "schemePrefix": "hiddify://import/",
+        "downloadUrl": "https://github.com/hiddify/hiddify-app/releases",
+        "enabled": true
+      },
+      {
+        "id": "streisand",
+        "name": "Streisand",
+        "platform": "iOS",
+        "schemePrefix": "streisand://import/",
+        "downloadUrl": "https://apps.apple.com/app/streisand/id6450534064",
+        "enabled": true
+      },
+      {
+        "id": "shadowrocket",
+        "name": "Shadowrocket",
+        "platform": "iOS",
+        "schemePrefix": "shadowrocket://add/sub://",
+        "downloadUrl": "https://apps.apple.com/app/shadowrocket/id932747118",
+        "enabled": true
+      },
+      {
+        "id": "clashverge",
+        "name": "Clash Verge Rev",
+        "platform": "Windows",
+        "schemePrefix": "clash://install-config?url=",
+        "downloadUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+        "enabled": true
+      },
+      {
+        "id": "wireguard_app",
+        "name": "WireGuard Official",
+        "platform": "macOS",
+        "schemePrefix": "wireguard://import?url=",
+        "downloadUrl": "https://www.wireguard.com/install/",
+        "enabled": true
+      }
+    ]
+  },
+  "resellers": [
+    {
+      "id": "res-1",
+      "name": "آرین دیجیتال (نماینده طلایی)",
+      "username": "aryan_vip",
+      "telegramId": "@AryanVPN_Admin",
+      "trafficQuotaGb": 10000,
+      "trafficUsedGb": 3420,
+      "maxUsers": 500,
+      "activeUsers": 214,
+      "balanceUsd": 420.5,
+      "commissionPercent": 25,
+      "canCustomizeSub": true,
+      "status": "active",
+      "note": "فروشنده تخصصی پکیج گیمینگ و اینستاگرام"
+    },
+    {
+      "id": "res-2",
+      "name": "تهران نت پلاس",
+      "username": "tehrannet",
+      "telegramId": "@TehranNetSupport",
+      "trafficQuotaGb": 5000,
+      "trafficUsedGb": 1890,
+      "maxUsers": 250,
+      "activeUsers": 118,
+      "balanceUsd": 165,
+      "commissionPercent": 20,
+      "canCustomizeSub": true,
+      "status": "active",
+      "note": "نماینده فروش اکانت‌های ترید و هوش مصنوعی"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-1",
+      "name": "گیمینگ توربو ۱ ماهه",
+      "preset": "gaming",
+      "trafficGb": 80,
+      "durationDays": 30,
+      "maxDevices": 2,
+      "priceUsd": 3.5,
+      "priceIrrToman": 195000,
+      "popular": true
+    },
+    {
+      "id": "plan-2",
+      "name": "اینستاگرام و یوتیوب 4K",
+      "preset": "youtube",
+      "trafficGb": 150,
+      "durationDays": 30,
+      "maxDevices": 3,
+      "priceUsd": 4.5,
+      "priceIrrToman": 260000
+    },
+    {
+      "id": "plan-3",
+      "name": "ترید و هوش مصنوعی IP ثابت",
+      "preset": "ai_trade",
+      "trafficGb": 60,
+      "durationDays": 30,
+      "maxDevices": 2,
+      "priceUsd": 5.5,
+      "priceIrrToman": 320000
+    },
+    {
+      "id": "plan-4",
+      "name": "نامحدود ۳ ماهه VIP",
+      "preset": "anti_censor",
+      "trafficGb": 0,
+      "durationDays": 90,
+      "maxDevices": 4,
+      "priceUsd": 14,
+      "priceIrrToman": 790000
+    }
+  ],
+  "settings": {
+    "panelDomain": "panel.access-limoo.net",
+    "subDomain": "sub.access-limoo.net",
+    "panelPort": 2096,
+    "customLoginPath": "/access-admin",
+    "twoFactorEnabled": true,
+    "autoBackupHours": 6,
+    "telegramBotEnabled": true,
+    "telegramBotToken": "7194829103:AAH_Access_Limoo_Bot_Token",
+    "telegramAdminChatId": "584920144",
+    "telegramChannelRequired": "@AccessNetwork",
+    "paymentCardNumber": "6037-9975-9012-4418",
+    "paymentUsdtTrc20": "TX9k8Qp2rN4vL6mZ1bC3dF5hJ7kM9pR2sT",
+    "defaultTargetCountry": "IR",
+    "warpLicenseKey": "WARP-PLUS-9F2A-8C1D-4E7B",
+    "geoDirectCountries": [
+      "IR",
+      "Private"
+    ],
+    "blockAdsAndMalware": true
+  },
+  "botConfig": {
+    "enabled": true,
+    "botUsername": "@AccessLimooBot",
+    "welcomeMessage": "سلام خوش آمدید! به ربات فروش خودکار و هوشمند Access خوش آمدید.\nبا یک کلیک سرور گیمینگ، اینستاگرام، یوتیوب یا تست رایگان دریافت کنید.",
+    "forceJoinEnabled": true,
+    "forceJoinChannel": "@AccessNetwork",
+    "testAccountEnabled": true,
+    "testAccountMb": 500,
+    "testAccountHours": 24,
+    "configPrefix": "ACC_",
+    "referralPercent": 15,
+    "supportUsername": "@Limoo_Support",
+    "cardToCardEnabled": true,
+    "cardHolderName": "لیمو نتورک",
+    "zarinpalMerchantId": "",
+    "zarinpalEnabled": false,
+    "zibalMerchantId": "",
+    "zibalEnabled": false,
+    "nowPaymentsApiKey": "",
+    "nowPaymentsEnabled": false,
+    "webhookRegistered": false,
+    "promoCodes": [
+      {
+        "id": "prm-1",
+        "code": "LIMOO20",
+        "discountPercent": 20,
+        "maxUses": 100,
+        "usedCount": 0,
+        "active": true
+      },
+      {
+        "id": "prm-2",
+        "code": "GAMING10",
+        "discountPercent": 10,
+        "maxUses": 50,
+        "usedCount": 0,
+        "active": true
+      }
+    ],
+    "orders": [],
+    "botCustomersCount": 0
+  },
+  "botCustomers": [],
+  "auditLogs": [
+    {
+      "id": "log-1796670841174",
+      "action": "SYSTEM_BOOT",
+      "actor": "Access Core",
+      "detail": "Initialized database on localhost (linux x64)",
+      "timestamp": "2026-12-07T19:14:01.174Z"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "PasargadX",
+  "description": "Next-generation multi-core VPN management panel supporting Xray, Sing-box, WireGuard, OpenVPN, Hysteria2, TUIC, one-click specialized servers, and customizable subscription pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
